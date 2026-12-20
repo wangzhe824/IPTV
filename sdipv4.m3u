@@ -344,13 +344,13 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001107/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001061/index.m3u8
 #EXTINF:-1 tvg-name="禹城综艺" group-title="山东频道",禹城综艺
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001062/index.m3u8
-#EXTINF:-1 tvg-name="郓城新闻" group-title="山东频道",郓城新闻
+#EXTINF:-1 tvg-name="郓城综合" group-title="山东频道",郓城综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001041/index.m3u8
 #EXTINF:-1 tvg-name="淄博民生" group-title="山东频道",淄博民生
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000294/index.m3u8
 #EXTINF:-1 tvg-name="淄博文旅" group-title="山东频道",淄博文旅
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000293/index.m3u8
-#EXTINF:-1 tvg-name="淄博新闻" group-title="山东频道",淄博新闻
+#EXTINF:-1 tvg-name="淄博新闻综合" group-title="山东频道",淄博新闻综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000292/index.m3u8
 #EXTINF:-1 tvg-name="淄博影视" group-title="山东频道",淄博影视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001037/index.m3u8
@@ -362,13 +362,13 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001038/index.m3u8
 
 #EXTINF:-1 tvg-name="咸宁综合" group-title="山东频道",咸宁综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000269/index.m3u8
-#EXTINF:-1 tvg-name="东营综合" group-title="山东频道",东营综合
+#EXTINF:-1 tvg-name="东平综合" group-title="山东频道",东平综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001001/index.m3u8
 #EXTINF:-1 tvg-name="岱岳TV" group-title="山东频道",岱岳TV
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001013/index.m3u8
 #EXTINF:-1 tvg-name="临淄TV" group-title="山东频道",临淄TV
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001021/index.m3u8
-#EXTINF:-1 tvg-name="湖州综合" group-title="山东频道",湖州综合
+#EXTINF:-1 tvg-name="滕州综合" group-title="山东频道",滕州综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001028/index.m3u8
 #EXTINF:-1 tvg-name="济阳综合" group-title="山东频道",济阳综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001030/index.m3u8
@@ -390,9 +390,9 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001102/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001111/index.m3u8
 #EXTINF:-1 tvg-name="任城-2" group-title="山东频道",任城-2
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001112/index.m3u8
-#EXTINF:-1 tvg-name="梁山" group-title="山东频道",梁山
+#EXTINF:-1 tvg-name="泰山" group-title="山东频道",泰山
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001114/index.m3u8
-#EXTINF:-1 tvg-name="沭河电视" group-title="山东频道",沭河电视
+#EXTINF:-1 tvg-name="莱芜电视" group-title="山东频道",莱芜电视
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001115/index.m3u8
 #EXTINF:-1 tvg-name="汶上综合" group-title="山东频道",汶上综合
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001116/index.m3u8
@@ -402,5 +402,5 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001119/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002031/index.m3u8
 #EXTINF:-1 tvg-name="无台标" group-title="山东频道",无台标
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002032/index.m3u8
-#EXTINF:-1 tvg-name="纪录片" group-title="山东频道",纪录片
+#EXTINF:-1 tvg-name="智慧康养" group-title="山东频道",智慧康养
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00002033/index.m3u8
